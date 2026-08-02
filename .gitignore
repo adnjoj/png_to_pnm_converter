@@ -7,11 +7,6 @@
 .idea
 .vs-code
 cmake-build-debug
-CMakeLists.txt
-
-test_data
-
-lib
 
 # User-specific files
 *.rsuser
