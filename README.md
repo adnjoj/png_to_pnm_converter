@@ -4,7 +4,7 @@ This C program converts a PNG image to a PNM file. It supports three different d
 
 ## Input/Output Format
 
-The path to the input PNG file single PNG file is passed as the first argument. The generated PNM file will be written to the path, passed as the second argument.
+The path to the input PNG file is passed as the first argument. The generated PNM file will be written to the path, passed as the second argument.
 
 ## Select library
 
